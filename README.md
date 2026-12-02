@@ -62,6 +62,9 @@ Supermarket_Sales_Analysis/
 ├── main.py
 └── README.md
 ```
+## 📸 Dashboard Preview
+
+![Supermarket Sales Dashboard](screenshots/dashboard.png)
 
 ## 📊 Key Project Modules
 
